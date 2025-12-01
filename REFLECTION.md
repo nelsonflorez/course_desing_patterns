@@ -141,6 +141,29 @@ class Config:
 - **Testing continuo** previene regresiones
 - **Documentación** facilita comprensión y adopción
 
+## Reflexión del Proceso
+
+### ¿Qué fue lo más fácil?
+- **Identificar code smells** - Los problemas eran evidentes
+- **Aplicar patrones conocidos** - Repository, Strategy, etc.
+
+### ¿Qué fue lo más desafiante?
+- **Refactorización incremental** manteniendo funcionalidad
+- **Balance entre flexibilidad y simplicidad**
+- **Evitar over-engineering**
+
+### ¿Qué patrones encontraste más útiles?
+- **Repository Pattern** - Para abstracción de datos
+- **Strategy Pattern** - Para autenticación flexible
+- **Decorator Pattern** - Para cross-cutting concerns
+- **Service Layer** - Para lógica de negocio centralizada
+
+### ¿Qué aprendiste en el proceso?
+- **Testabilidad es indicador de calidad**
+- **SOLID tiene impacto medible en productividad**
+- **Patrones resuelven problemas reales, no son overhead**
+- **Configuración externa es fundamental**
+
 ## Recomendaciones
 
 ### Para Nuevos Proyectos
